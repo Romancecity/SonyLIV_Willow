@@ -5,9 +5,9 @@
   "website": "https://anamul.pages.dev",
   "work_place": "https://ireentechnology.netlify.app",
   "version": "1.0",
-  "channels_amount": 128,
-  "live_count": 21,
-  "last_update": "12:57 AM 30-11-2026",
+  "channels_amount": 130,
+  "live_count": 23,
+  "last_update": "01:01 AM 30-11-2026",
   "events": [
     {
       "match_id": "B0HT755ZQ1",
@@ -359,6 +359,37 @@
       "is_free": false,
       "stream_url_alpha": {
         "Server 1": "https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8"
+      }
+    },
+    {
+      "match_id": "ol-vs-monaco-ligue-one-live-match",
+      "title": "OL vs Monaco",
+      "sport": "Football",
+      "sub_category": "French Ligue 1 2026/27",
+      "status": "LIVE",
+      "start_time_bst": "Nov 30, 2026, 01:45:00 AM",
+      "time": "Nov 30, 2026, 01:45:00 AM",
+      "logo": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1795602840540x302.jpg",
+      "cover_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1795602840540x302.jpg",
+      "is_free": false,
+      "stream_url_alpha": {
+        "Server 1": "https://tencent-cdn.tapmad.com/v1/01a1456f124d15fc600b1e3e9683d7/01a145990eba15fc60e91e1786b054/main.m3u8"
+      }
+    },
+    {
+      "match_id": "laliga--real-sociedad-vs-sevilla-live",
+      "title": "Real Sociedad vs Sevilla",
+      "sport": "Football",
+      "sub_category": "LaLiga 2026/27",
+      "status": "LIVE",
+      "start_time_bst": "Nov 30, 2026, 02:00:00 AM",
+      "time": "Nov 30, 2026, 02:00:00 AM",
+      "logo": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1795682549540x302.jpg",
+      "cover_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1795682549540x302.jpg",
+      "is_free": false,
+      "stream_url_alpha": {
+        "Server 1": "https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8",
+        "Server 2": "https://serieAleague.akamaized.net/hls/live/2107107/A1@25853-tapmad/master.m3u8"
       }
     },
     {
