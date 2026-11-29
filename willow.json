@@ -5,9 +5,9 @@
   "website": "https://anamul.pages.dev",
   "work_place": "https://ireentechnology.netlify.app",
   "version": "1.0",
-  "channels_amount": 116,
+  "channels_amount": 115,
   "live_count": 27,
-  "last_update": "09:42 PM 29-11-2026",
+  "last_update": "09:45 PM 29-11-2026",
   "events": [
     {
       "match_id": "B0HT755ZQ1",
@@ -415,18 +415,6 @@
       }
     },
     {
-      "match_id": "1090556117",
-      "title": "Upcoming - 2nd Test - India Tour Of New Zealand 2026",
-      "synopsis": "Tune in to catch all the action from India Tour of New Zealand 2026, only on Sony LIV.",
-      "status": "UPCOMING",
-      "time": "",
-      "cover_image": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029788/1795451381057343_INDvsNZ_2Test_promo_landscape_thumb.jpg",
-      "logo": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029788/1795451381057343_INDvsNZ_2Test_promo_landscape_thumb.jpg",
-      "match_url": "https://www.sonyliv.com/custom-live/1090556117",
-      "is_free": false,
-      "stream_url": {}
-    },
-    {
       "match_id": "longines-fei-jumping-world-cup-2026",
       "title": "Qualifer Leg - Madrid (ESP)",
       "sport": "Sports",
@@ -439,22 +427,6 @@
       "is_free": false,
       "stream_url_alpha": {
         "Server 1": "https://multiregion-asia-cdn.tapmad.com/v1/01a1548c4faf15fc600b1e3e968408/01a1548c7fde1ea557841e1612cf76/main.m3u8"
-      }
-    },
-    {
-      "match_id": "auxerre-vs-marseille-ligue-one-live-match",
-      "title": "Auxerre vs Marseille",
-      "sport": "Football",
-      "sub_category": "French Ligue 1 2026/27",
-      "status": "LIVE",
-      "start_time_bst": "Nov 29, 2026, 08:00:00 PM",
-      "time": "Nov 29, 2026, 08:00:00 PM",
-      "logo": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1795602183540x302.jpg",
-      "cover_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1795602183540x302.jpg",
-      "is_free": false,
-      "stream_url_alpha": {
-        "Server 1": "https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8",
-        "Server 2": "https://serieAleague.akamaized.net/hls/live/2107107/A1@25853-tapmad/master.m3u8"
       }
     },
     {
@@ -477,13 +449,15 @@
       "title": "Toulouse vs Rennes",
       "sport": "Football",
       "sub_category": "French Ligue 1 2026/27",
-      "status": "UPCOMING",
+      "status": "LIVE",
       "start_time_bst": "Nov 29, 2026, 10:15:00 PM",
       "time": "Nov 29, 2026, 10:15:00 PM",
       "logo": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1795602534540x302.jpg",
       "cover_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1795602534540x302.jpg",
       "is_free": false,
-      "stream_url_alpha": {}
+      "stream_url_alpha": {
+        "Server 1": "https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8"
+      }
     },
     {
       "match_id": "laliga--celta-vs-villarreal-live",
@@ -664,6 +638,19 @@
       "time": "Dec 02, 2026, 06:15:00 PM",
       "logo": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1795761338540x302.jpg",
       "cover_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1795761338540x302.jpg",
+      "is_free": false,
+      "stream_url_alpha": {}
+    },
+    {
+      "match_id": "saudi-pro-league--al-riyadh-vs-al-hilal-live",
+      "title": "Al-Riyadh vs Al-Hilal",
+      "sport": "Football",
+      "sub_category": "Saudi Pro League 2026/27",
+      "status": "UPCOMING",
+      "start_time_bst": "Dec 21, 2026, 08:45:00 PM",
+      "time": "Dec 21, 2026, 08:45:00 PM",
+      "logo": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1792147708540x302.jpg",
+      "cover_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1792147708540x302.jpg",
       "is_free": false,
       "stream_url_alpha": {}
     },
