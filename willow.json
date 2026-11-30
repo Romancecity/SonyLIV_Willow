@@ -5,21 +5,27 @@
   "website": "https://anamul.pages.dev",
   "work_place": "https://ireentechnology.netlify.app",
   "version": "1.0",
-  "channels_amount": 204,
-  "live_count": 10,
-  "last_update": "03:05 AM 01-12-2026",
+  "channels_amount": 205,
+  "live_count": 12,
+  "last_update": "03:09 AM 01-12-2026",
   "events": [
     {
       "match_id": "B0HMC669H2",
       "title": "India tour of New Zealand 2026 - 2nd Test - New Zealand vs India",
       "synopsis": "India tour of New Zealand 2026 - 2nd Test - New Zealand vs India",
-      "status": "UPCOMING",
-      "time": "Live at 3:30 AM BDT",
-      "cover_image": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.19313f89-c5fa-4a9c-9365-3678c06bba58/13/BOXART-16X9/en-US._UR1920,1080_.jpeg",
+      "status": "LIVE",
+      "time": "3:30 AM BDT",
+      "cover_image": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.19313f89-c5fa-4a9c-9365-3678c06bba58/15/BOXART-16X9/en-US._UR1920,1080_.jpeg",
       "match_url": "https://www.amazon.com/gp/video/detail/B0HMC669H2?jic=32%7CCgh3aWxsb3d0dhIMc3Vic2NyaXB0aW9u&ref_=atv_3p_amz_c_Gu0OSt_2_1",
       "is_free": false,
-      "stream_url_alpha": "",
-      "drm_key": ""
+      "stream_url_alpha": {
+        "Fistly Server": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/kucf2h1t9d/out/v1/6507895d82844936aa867ed310affcce/cenc.mpd",
+        "Amazon Server": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/kucf2h1t9d/out/v1/6507895d82844936aa867ed310affcce/cenc.mpd",
+        "Akamai Server": "https://a96aivottlinear-a.akamaihd.net/OTTB/iad-nitro/live/clients/dash/enc/kucf2h1t9d/out/v1/6507895d82844936aa867ed310affcce/cenc.mpd",
+        "Cloudfront Server 1": "https://ss-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/kucf2h1t9d/out/v1/6507895d82844936aa867ed310affcce/cenc.mpd",
+        "Cloudfront Server 2": "https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/kucf2h1t9d/out/v1/6507895d82844936aa867ed310affcce/cenc.mpd"
+      },
+      "drm_key": "43791556ff6b879056f156ce170c4597:940301c0276c3ff783397a48d3d2f43b"
     },
     {
       "match_id": "B0HRNV9VKC",
@@ -267,6 +273,23 @@
       "drm_key": "0bd0136d2728be3d6506cfe054a3fd59:27ae4995704be63440c0dcb001b2abbd"
     },
     {
+      "match_id": "B0HMC669H2",
+      "title": "India tour of New Zealand 2026 - 2nd Test - New Zealand vs India",
+      "synopsis": "India tour of New Zealand 2026 - 2nd Test - New Zealand vs India",
+      "status": "LIVE",
+      "time": "LIVE NOW",
+      "cover_image": "https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.19313f89-c5fa-4a9c-9365-3678c06bba58/15/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/s-z/willowtv/logos/channels-logo-white-stacked.png%7C0,0,1920,1080+0,0,1920,1080+1724,885,117,117_kvebed36e78eaa0330f200bb6045a52aca_SX624_FMjpg_.jpeg",
+      "match_url": "https://www.amazon.com/gp/video/detail/B0HMC669H2",
+      "is_free": false,
+      "stream_url": {
+        "Fastly Server": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/kucf2h1t9d/out/v1/6507895d82844936aa867ed310affcce/cenc.mpd",
+        "Amazon Server": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/kucf2h1t9d/out/v1/6507895d82844936aa867ed310affcce/cenc.mpd",
+        "Cloudfront Server 1": "https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/kucf2h1t9d/out/v1/6507895d82844936aa867ed310affcce/cenc.mpd",
+        "Cloudfront Server 2": "https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/kucf2h1t9d/out/v1/6507895d82844936aa867ed310affcce/cenc.mpd"
+      },
+      "drm_key": "43791556ff6b879056f156ce170c4597:940301c0276c3ff783397a48d3d2f43b"
+    },
+    {
       "match_id": "B0HQJPGPT2",
       "title": "Nov 30 - PTT Newport Beach",
       "synopsis": "Nov 30 - PTT Newport Beach",
@@ -309,6 +332,18 @@
       "drm_key": "8e7d14f99bd791a86e89684d3a42c9c9:5f0e6fce6d1ca06cd6a864858fff4572"
     },
     {
+      "match_id": "1090557608",
+      "title": "2nd Test - Day 5 - 1 Dec 2026",
+      "synopsis": "India head into Day 5 at 115/1, needing 303 more runs to chase New Zealand's target of 418. KL Rahul and Devdutt Padikkal remain unbeaten after a resilient partnership, while New Zealand look for early breakthroughs to keep their hopes of victory alive. Catch all the action LIVE, only on Sony LIV.",
+      "status": "UPCOMING",
+      "time": "01 Dec 2026, 03:25 AM",
+      "cover_image": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029915/1795588181010383_NZ_vs_IND_2nd_Test_Day5_landscape_thumb.jpg",
+      "logo": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029915/1795588181010383_NZ_vs_IND_2nd_Test_Day5_landscape_thumb.jpg",
+      "match_url": "https://www.sonyliv.com/custom-live/1090557608",
+      "is_free": false,
+      "stream_url": {}
+    },
+    {
       "match_id": "1090557668",
       "title": "Upcoming - Asia Cup 2027",
       "synopsis": "Watch all the action from the Asia Cup 2027, exclusively on Sony LIV.",
@@ -317,18 +352,6 @@
       "cover_image": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030376/1796043948049476_asia-cup-landscape.jpg",
       "logo": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030376/1796043948049476_asia-cup-landscape.jpg",
       "match_url": "https://www.sonyliv.com/custom-live/1090557668",
-      "is_free": false,
-      "stream_url": {}
-    },
-    {
-      "match_id": "1090556117",
-      "title": "Upcoming - 2nd Test - India Tour Of New Zealand 2026",
-      "synopsis": "Tune in to catch all the action from India Tour of New Zealand 2026, only on Sony LIV.",
-      "status": "UPCOMING",
-      "time": "",
-      "cover_image": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030371/179603793026996_NZ_A_vs_IND_A_2nd_Test_Day5_promo_DDT_landscape_thumb.jpg",
-      "logo": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030371/179603793026996_NZ_A_vs_IND_A_2nd_Test_Day5_promo_DDT_landscape_thumb.jpg",
-      "match_url": "https://www.sonyliv.com/custom-live/1090556117",
       "is_free": false,
       "stream_url": {}
     },
