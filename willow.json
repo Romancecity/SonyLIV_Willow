@@ -7,7 +7,7 @@
   "version": "1.0",
   "channels_amount": 269,
   "live_count": 25,
-  "last_update": "10:59 PM 11-12-2026",
+  "last_update": "11:01 PM 11-12-2026",
   "events": [
     {
       "match_id": "B0HQDMN6TN",
@@ -433,32 +433,19 @@
       }
     },
     {
-      "match_id": "saudi-pro-league--al-kholood-vs-al-hilal-live",
-      "title": "Al Kholood vs Al-Hilal",
-      "sport": "Football",
-      "sub_category": "Saudi Pro League 2026/27",
-      "status": "LIVE",
-      "start_time_bst": "Dec 11, 2026, 08:50:00 PM",
-      "time": "Dec 11, 2026, 08:50:00 PM",
-      "logo": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796978723540x302.jpg",
-      "cover_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796978723540x302.jpg",
-      "is_free": false,
-      "stream_url_alpha": {
-        "Server 1": "https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8"
-      }
-    },
-    {
       "match_id": "saudi-pro-league--al-ittihad-vs-al-ahli-live",
       "title": "Al-Ittihad vs Al-Ahli",
       "sport": "Football",
       "sub_category": "Saudi Pro League 2026/27",
-      "status": "UPCOMING",
+      "status": "LIVE",
       "start_time_bst": "Dec 11, 2026, 11:30:00 PM",
       "time": "Dec 11, 2026, 11:30:00 PM",
       "logo": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796978791540x302.jpg",
       "cover_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796978791540x302.jpg",
       "is_free": false,
-      "stream_url_alpha": {}
+      "stream_url_alpha": {
+        "Server 1": "https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8"
+      }
     },
     {
       "match_id": "auxerre-vs-toulouse-ligue-one-live-match",
@@ -639,6 +626,19 @@
       "time": "Dec 13, 2026, 01:45:00 AM",
       "logo": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796818654540x302.jpg",
       "cover_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796818654540x302.jpg",
+      "is_free": false,
+      "stream_url_alpha": {}
+    },
+    {
+      "match_id": "nice-vs-lens-ligue-one-live-match",
+      "title": "Nice vs Lens",
+      "sport": "Football",
+      "sub_category": "French Ligue 1 2026/27",
+      "status": "UPCOMING",
+      "start_time_bst": "Dec 13, 2026, 01:45:00 AM",
+      "time": "Dec 13, 2026, 01:45:00 AM",
+      "logo": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796809755540x302.jpg",
+      "cover_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796809755540x302.jpg",
       "is_free": false,
       "stream_url_alpha": {}
     },
