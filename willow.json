@@ -5,9 +5,9 @@
   "website": "https://anamul.pages.dev",
   "work_place": "https://ireentechnology.netlify.app",
   "version": "1.0",
-  "channels_amount": 205,
-  "live_count": 48,
-  "last_update": "10:29 PM 12-12-2026",
+  "channels_amount": 206,
+  "live_count": 49,
+  "last_update": "10:31 PM 12-12-2026",
   "events": [
     {
       "match_id": "B0HN2TPV9V",
@@ -521,13 +521,15 @@
       "title": "Malaga vs Barcelona",
       "sport": "Football",
       "sub_category": "LaLiga 2026/27",
-      "status": "UPCOMING",
+      "status": "LIVE",
       "start_time_bst": "Dec 12, 2026, 11:30:00 PM",
       "time": "Dec 12, 2026, 11:30:00 PM",
       "logo": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796985480540x302.jpg",
       "cover_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796985480540x302.jpg",
       "is_free": false,
-      "stream_url_alpha": {}
+      "stream_url_alpha": {
+        "Server 1": "https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8"
+      }
     },
     {
       "match_id": "angers-vs-strasbourg-ligue-one-live-match",
@@ -708,6 +710,19 @@
       "time": "Dec 14, 2026, 01:45:00 AM",
       "logo": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796818787540x302.jpg",
       "cover_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796818787540x302.jpg",
+      "is_free": false,
+      "stream_url_alpha": {}
+    },
+    {
+      "match_id": "laliga--real-madrid-vs-osasuna-live",
+      "title": "Real Madrid vs Osasuna",
+      "sport": "Football",
+      "sub_category": "LaLiga 2026/27",
+      "status": "UPCOMING",
+      "start_time_bst": "Dec 14, 2026, 02:00:00 AM",
+      "time": "Dec 14, 2026, 02:00:00 AM",
+      "logo": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796985839540x302.jpg",
+      "cover_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796985839540x302.jpg",
       "is_free": false,
       "stream_url_alpha": {}
     },
