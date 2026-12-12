@@ -5,9 +5,9 @@
   "website": "https://anamul.pages.dev",
   "work_place": "https://ireentechnology.netlify.app",
   "version": "1.0",
-  "channels_amount": 222,
-  "live_count": 21,
-  "last_update": "06:31 PM 12-12-2026",
+  "channels_amount": 223,
+  "live_count": 22,
+  "last_update": "06:34 PM 12-12-2026",
   "events": [
     {
       "match_id": "B0HN2TPV9V",
@@ -505,13 +505,15 @@
       "title": "Levante vs Alaves",
       "sport": "Football",
       "sub_category": "LaLiga 2026/27",
-      "status": "UPCOMING",
+      "status": "LIVE",
       "start_time_bst": "Dec 12, 2026, 07:00:00 PM",
       "time": "Dec 12, 2026, 07:00:00 PM",
       "logo": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/17969823311020x576.jpg",
       "cover_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/17969823311020x576.jpg",
       "is_free": false,
-      "stream_url_alpha": {}
+      "stream_url_alpha": {
+        "Server 1": "https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8"
+      }
     },
     {
       "match_id": "Villarreal vs Rayo Vallecano",
@@ -692,6 +694,19 @@
       "time": "Dec 13, 2026, 07:00:00 PM",
       "logo": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796985631540x302.jpg",
       "cover_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796985631540x302.jpg",
+      "is_free": false,
+      "stream_url_alpha": {}
+    },
+    {
+      "match_id": "lorient-vs-losc-ligue-one-live-match",
+      "title": "Lorient vs LOSC",
+      "sport": "Football",
+      "sub_category": "French Ligue 1 2026/27",
+      "status": "UPCOMING",
+      "start_time_bst": "Dec 13, 2026, 08:00:00 PM",
+      "time": "Dec 13, 2026, 08:00:00 PM",
+      "logo": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796818365540x302.jpg",
+      "cover_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796818365540x302.jpg",
       "is_free": false,
       "stream_url_alpha": {}
     },
