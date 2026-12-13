@@ -5,9 +5,9 @@
   "website": "https://anamul.pages.dev",
   "work_place": "https://ireentechnology.netlify.app",
   "version": "1.0",
-  "channels_amount": 191,
-  "live_count": 29,
-  "last_update": "07:41 PM 13-12-2026",
+  "channels_amount": 192,
+  "live_count": 30,
+  "last_update": "07:46 PM 13-12-2026",
   "events": [
     {
       "match_id": "B0HMH452DJ",
@@ -447,13 +447,15 @@
       "title": "Lorient vs LOSC",
       "sport": "Football",
       "sub_category": "French Ligue 1 2026/27",
-      "status": "UPCOMING",
+      "status": "LIVE",
       "start_time_bst": "Dec 13, 2026, 08:00:00 PM",
       "time": "Dec 13, 2026, 08:00:00 PM",
       "logo": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796818365540x302.jpg",
       "cover_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796818365540x302.jpg",
       "is_free": false,
-      "stream_url_alpha": {}
+      "stream_url_alpha": {
+        "Server 1": "https://tencent-cdn.tapmad.com/v1/01a1456f124d15fc600b1e3e9683d7/01a145990eba15fc60e91e1786b054/main.m3u8"
+      }
     },
     {
       "match_id": "laliga--deportivo-vs-athletic-live",
@@ -634,6 +636,19 @@
       "time": "Dec 18, 2026, 02:15:00 PM",
       "logo": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796287146540x302.jpg",
       "cover_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796287146540x302.jpg",
+      "is_free": false,
+      "stream_url_alpha": {}
+    },
+    {
+      "match_id": "sct-vs-sys-6th-t20-live",
+      "title": "Sydney Thunder vs Sydney Sixers",
+      "sport": "Cricket",
+      "sub_category": "Big Bash League 2026/27",
+      "status": "UPCOMING",
+      "start_time_bst": "Dec 19, 2026, 02:15:00 PM",
+      "time": "Dec 19, 2026, 02:15:00 PM",
+      "logo": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796894469540x302.jpg",
+      "cover_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796894469540x302.jpg",
       "is_free": false,
       "stream_url_alpha": {}
     },
