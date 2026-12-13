@@ -5,9 +5,9 @@
   "website": "https://anamul.pages.dev",
   "work_place": "https://ireentechnology.netlify.app",
   "version": "1.0",
-  "channels_amount": 150,
-  "live_count": 18,
-  "last_update": "10:02 AM 13-12-2026",
+  "channels_amount": 153,
+  "live_count": 22,
+  "last_update": "10:06 AM 13-12-2026",
   "events": [
     {
       "match_id": "B0HLPZMRSV",
@@ -38,13 +38,26 @@
       "match_id": "B0HQCWCGQW",
       "title": "ACC Women's U19 Asia Cup 2026 - 5th Match - Indonesia Women U19 vs Thailand Women U19",
       "synopsis": "ACC Women's U19 Asia Cup 2026 - 5th Match - Indonesia Women U19 vs Thailand Women U19",
-      "status": "UPCOMING",
-      "time": "Live at 10:30 AM BDT",
-      "cover_image": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.86b529f5-c435-44ec-a9cf-cd054b8b66d5/2/BOXART-16X9/en-US._UR1920,1080_.jpeg",
+      "status": "LIVE",
+      "time": "10:15 AM BDT",
+      "cover_image": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.86b529f5-c435-44ec-a9cf-cd054b8b66d5/3/BOXART-16X9/en-US._UR1920,1080_.jpeg",
       "match_url": "https://www.amazon.com/gp/video/detail/B0HQCWCGQW?jic=32%7CCgh3aWxsb3d0dhIMc3Vic2NyaXB0aW9u&ref_=atv_3p_amz_c_Gu0OSt_2_2",
       "is_free": false,
-      "stream_url_alpha": "",
-      "drm_key": ""
+      "stream_url_alpha": {
+        "Fistly Server": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/v0z9ytla4v/out/v1/6c7a62457b3640e581aeb95af36d3e5e/cenc.mpd",
+        "Amazon Server": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/v0z9ytla4v/out/v1/6c7a62457b3640e581aeb95af36d3e5e/cenc.mpd",
+        "Akamai Server": "https://a96aivottlinear-a.akamaihd.net/OTTB/iad-nitro/live/clients/dash/enc/v0z9ytla4v/out/v1/6c7a62457b3640e581aeb95af36d3e5e/cenc.mpd",
+        "Cloudfront Server 1": "https://ss-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/v0z9ytla4v/out/v1/6c7a62457b3640e581aeb95af36d3e5e/cenc.mpd",
+        "Cloudfront Server 2": "https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/v0z9ytla4v/out/v1/6c7a62457b3640e581aeb95af36d3e5e/cenc.mpd"
+      },
+      "stream_url_bravo": {
+        "Fistly Server": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/yksuulxyrh/out/v1/b71fa21624eb4cf084bd21ec545007ec/cenc.mpd",
+        "Amazon Server": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/yksuulxyrh/out/v1/b71fa21624eb4cf084bd21ec545007ec/cenc.mpd",
+        "Akamai Server": "https://a96aivottlinear-a.akamaihd.net/OTTB/pdx-nitro/live/clients/dash/enc/yksuulxyrh/out/v1/b71fa21624eb4cf084bd21ec545007ec/cenc.mpd",
+        "Cloudfront Server 1": "https://ss-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/yksuulxyrh/out/v1/b71fa21624eb4cf084bd21ec545007ec/cenc.mpd",
+        "Cloudfront Server 2": "https://dash-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/yksuulxyrh/out/v1/b71fa21624eb4cf084bd21ec545007ec/cenc.mpd"
+      },
+      "drm_key": "91dc514239d76de65f22329317fe8107:c162eb55b9beded4b20f2e4a106dc3c6"
     },
     {
       "match_id": "B0HMH452DJ",
@@ -277,6 +290,20 @@
       "drm_key": "73cc4a75455e515e04517b6e66ec955b:7d62d7343cbc9ea399efb5bd37b1c063"
     },
     {
+      "match_id": "B0HVC11STL",
+      "title": "MLS El Resumen⁩",
+      "synopsis": "MLS El Resumen⁩",
+      "status": "LIVE",
+      "time": "LIVE NOW",
+      "cover_image": "https://images-na.ssl-images-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.5ec4dfed-06bd-468b-be6b-0dc6a332d662/2/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/appletvus/logos/channels-logo-white-stacked.png%7C0,0,1920,1080+0,0,1920,1080+1607,885,234,117_kv6e4ed7a60d36179896a92487d4bec652_SX624_FMpng_.png",
+      "match_url": "https://www.amazon.com/gp/video/detail/B0HVC11STL",
+      "is_free": false,
+      "stream_url": {
+        "Original Server": "https://live-pv-ta-enf.amazon.fastly-edge.com/$T$2D3RhEOhAQWhBFgkOWE2NWFkMDQtYzk4NS00OTZhLWE4NzQtYTkwMzY2M2FiNzFlWIimAWpwcmltZXZpZGVvBBprMeZiBhprHh_iA2ZmYXN0bHkCeChmaWQ6MDFhMjZkYWMtOGJmNS03NWVjLWIyZTMtODRjNjQ1OTliMjcyGQE4oQWhAngzL2pmeHJkbGViaDYvb3V0L3YxLzVlNzBkZTc3ZmY3ZDRmYThiNjAzNTBkNDAzZjE0MTRmWCBGbhoCOEavHWx514snvaMdjuvPipY7UJ6hOUvSIlhb6Q/pdx-nitro/startover/clients/dash/manipulated-manifest-pdx-prod/enc/jfxrdlebh6/out/v1/5e70de77ff7d4fa8b60350d403f1414f/61345d34-ad23-48d7-a734-f9b595385fc9-cenc.mpd"
+      },
+      "drm_key": "6d9347fec225a195d1fb42ecc56e5ac5:78fc199373df2a35dd386c84d9fe2f18"
+    },
+    {
       "match_id": "B0HLPZMRSV",
       "title": "New Zealand tour of Australia 2026-27 - 1st Test - Australia vs New Zealand",
       "synopsis": "New Zealand tour of Australia 2026-27 - 1st Test - Australia vs New Zealand",
@@ -294,18 +321,35 @@
       "drm_key": "2c4c61b737c8be0da7b55a614ffb3ebc:beacccaf58a9f2c0c988c954edd35943"
     },
     {
-      "match_id": "B0HSY17QGS",
-      "title": "WPT Prime Championship Final Table",
-      "synopsis": "WPT Prime Championship Final Table",
+      "match_id": "B0HQCWCGQW",
+      "title": "ACC Women's U19 Asia Cup 2026 - 5th Match - Indonesia Women U19 vs Thailand Women U19",
+      "synopsis": "ACC Women's U19 Asia Cup 2026 - 5th Match - Indonesia Women U19 vs Thailand Women U19",
       "status": "LIVE",
       "time": "LIVE NOW",
-      "cover_image": "https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.5e04c92f-2438-448d-9efa-7feafd79b1f7/4/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg",
-      "match_url": "https://www.amazon.com/gp/video/detail/B0HSY17QGS",
+      "cover_image": "https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.86b529f5-c435-44ec-a9cf-cd054b8b66d5/3/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/s-z/willowtv/logos/channels-logo-white-stacked.png%7C0,0,1920,1080+0,0,1920,1080+1724,885,117,117_kvebed36e78eaa0330f200bb6045a52aca_SX624_FMjpg_.jpeg",
+      "match_url": "https://www.amazon.com/gp/video/detail/B0HQCWCGQW",
       "is_free": false,
       "stream_url": {
-        "Original Server": "https://ABAGKOSAAAAAAAAMD5GMFWSNCX437.ta-enf.emt-cf.live.pv-cdn.net/$T$2D3RhEOhAQWhBFgkYzQ1OWU1YmItZDgxMS00NGM2LTgwYzQtNTNkZDc3NTIwODk5WIymAWpwcmltZXZpZGVvBBprMZkLBhprHdKLA2pjbG91ZGZyb250AngoZmlkOjAxYTI2YzdlLTZmN2UtNzQzOS1hNTlkLWI0YTYxMmY2ZDE5NhkBOKEFoQJ4My9zc3l6aHFudm1zL291dC92MS9jNjZmMjM0NzE1NDE0MzQ0YTA1MmNmMjlmMzkwMTZjZFggsHWh5TuONSnaWABd50Ou8JCWsiuBmSI2pN8LHX3cX-k/CMH/f6038b88aa69447da4a3e793b671fb13/v1/dash/791992545818/imdb_amagi_amzn1_dv_live_csid_6336badc-8cb2-43b0-8106-8e7dfe05ae41_us-east-1_cmh_dash_h264/startover/clients/dash/manipulated-manifest-iad-prod/enc/ssyzhqnvms/out/v1/c66f234715414344a052cf29f39016cd/969f0b2c-5dde-45fb-bee5-eef7358fe876-cenc.mpd?aws.sessionId=710d3ddf-a832-4204-86ec-8b2be245f97a"
+        "Fastly Server": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/yksuulxyrh/out/v1/b71fa21624eb4cf084bd21ec545007ec/cenc.mpd",
+        "Amazon Server": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/yksuulxyrh/out/v1/b71fa21624eb4cf084bd21ec545007ec/cenc.mpd",
+        "Cloudfront Server 1": "https://dash-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/yksuulxyrh/out/v1/b71fa21624eb4cf084bd21ec545007ec/cenc.mpd",
+        "Cloudfront Server 2": "https://hls-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/yksuulxyrh/out/v1/b71fa21624eb4cf084bd21ec545007ec/cenc.mpd"
       },
-      "drm_key": "72c30ce1b2f3afcb4bda73d25866c54f:d67e3b3dbe99e6693a56295e54d313e0"
+      "drm_key": "91dc514239d76de65f22329317fe8107:c162eb55b9beded4b20f2e4a106dc3c6"
+    },
+    {
+      "match_id": "B0HV3X42GY",
+      "title": "MLS Wrap-Up⁩",
+      "synopsis": "MLS Wrap-Up⁩",
+      "status": "LIVE",
+      "time": "LIVE NOW",
+      "cover_image": "https://images-na.ssl-images-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.deba9886-6705-4905-9d2d-091628b6f47b/3/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/appletvus/logos/channels-logo-white-stacked.png%7C0,0,1920,1080+0,0,1920,1080+1607,885,234,117_kv6e4ed7a60d36179896a92487d4bec652_SX624_FMpng_.png",
+      "match_url": "https://www.amazon.com/gp/video/detail/B0HV3X42GY",
+      "is_free": false,
+      "stream_url": {
+        "Original Server": "https://live-pv-ta-enf.amazon.fastly-edge.com/$T$2D3RhEOhAQWhBFgkOWE2NWFkMDQtYzk4NS00OTZhLWE4NzQtYTkwMzY2M2FiNzFlWIimAWpwcmltZXZpZGVvBBprMeZkBhprHh_kA2ZmYXN0bHkCeChmaWQ6MDFhMjZkYWMtOTRjYi03N2FhLThiODMtMmE0MGRmMTY0YjU2GQE4oQWhAngzL3J4OXpmNnZqNmUvb3V0L3YxLzgxZTkxYjk1MWQxMDRlMGM5ZmM1NjhmYzYxZWEwNDMzWCAZ5SabYAkbODf1x1huzF-CAcVY2igPShSDDPZdEr3-MA/pdx-nitro/startover/clients/dash/manipulated-manifest-pdx-prod/enc/rx9zf6vj6e/out/v1/81e91b951d104e0c9fc568fc61ea0433/1ec7352e-e198-443b-b628-a9f4b49b97ef-cenc.mpd"
+      },
+      "drm_key": "6f2352185869dd2e1f8e54e03a2d57dd:77a7a261e6e5f765969c1a6d2b5a8d6c"
     },
     {
       "match_id": "B0HSK87821",
@@ -322,18 +366,18 @@
       "drm_key": "e11400060df25f2c3d3ca1488c801793:fb179676ff9680ca717df89e0fe06c47"
     },
     {
-      "match_id": "B0HQ5H26X3",
-      "title": "Dec 12 - UTR PTT Newport Beach",
-      "synopsis": "Dec 12 - UTR PTT Newport Beach",
+      "match_id": "B0HSY17QGS",
+      "title": "WPT Prime Championship Final Table",
+      "synopsis": "WPT Prime Championship Final Table",
       "status": "LIVE",
       "time": "LIVE NOW",
-      "cover_image": "https://images-na.ssl-images-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.3ba044b6-cc6e-472c-8996-87960eb8b4f8/5/BOXART-16X9/en-US._UR1920,1080_SX624_FMpng_.png",
-      "match_url": "https://www.amazon.com/gp/video/detail/B0HQ5H26X3",
+      "cover_image": "https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.5e04c92f-2438-448d-9efa-7feafd79b1f7/4/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg",
+      "match_url": "https://www.amazon.com/gp/video/detail/B0HSY17QGS",
       "is_free": false,
       "stream_url": {
-        "Original Server": "https://ABGRUUMAAAAAAAAMHE2AYBKYUBBBR.ta-enf.bia-cf.live.pv-cdn.net/$T$2D3RhEOhAQWhBFgkYzQ1OWU1YmItZDgxMS00NGM2LTgwYzQtNTNkZDc3NTIwODk5WIymAWpwcmltZXZpZGVvBBprMZIABhprHcuAA2pjbG91ZGZyb250AngoZmlkOjAxYTI2YzYyLWVlZWMtNzRkNi04MjQ1LTc1NTg0ZjMyZmRiNxkBOKEFoQJ4My9lNWgyaTZidWtlL291dC92MS8zZGNlNzE0YThmMzg0YTk1OGQwMjlkMGZjMGI2NWRkYlgga58l3YarysSK7pAe-PpIsR2w6cOo3cDiYY1pFwq1jmU/pdx-nitro/startover/clients/dash/manipulated-manifest-pdx-prod/enc/e5h2i6buke/out/v1/3dce714a8f384a958d029d0fc0b65ddb/7ccb8c0a-b693-418d-a1b6-476816dcefe9-cenc.mpd"
+        "Original Server": "https://ABAGKOSAAAAAAAAMD5GMFWSNCX437.ta-enf.emt-cf.live.pv-cdn.net/$T$2D3RhEOhAQWhBFgkYzQ1OWU1YmItZDgxMS00NGM2LTgwYzQtNTNkZDc3NTIwODk5WIymAWpwcmltZXZpZGVvBBprMZkLBhprHdKLA2pjbG91ZGZyb250AngoZmlkOjAxYTI2YzdlLTZmN2UtNzQzOS1hNTlkLWI0YTYxMmY2ZDE5NhkBOKEFoQJ4My9zc3l6aHFudm1zL291dC92MS9jNjZmMjM0NzE1NDE0MzQ0YTA1MmNmMjlmMzkwMTZjZFggsHWh5TuONSnaWABd50Ou8JCWsiuBmSI2pN8LHX3cX-k/CMH/f6038b88aa69447da4a3e793b671fb13/v1/dash/791992545818/imdb_amagi_amzn1_dv_live_csid_6336badc-8cb2-43b0-8106-8e7dfe05ae41_us-east-1_cmh_dash_h264/startover/clients/dash/manipulated-manifest-iad-prod/enc/ssyzhqnvms/out/v1/c66f234715414344a052cf29f39016cd/969f0b2c-5dde-45fb-bee5-eef7358fe876-cenc.mpd?aws.sessionId=710d3ddf-a832-4204-86ec-8b2be245f97a"
       },
-      "drm_key": "49744f988897533e63ac8d0c482e6f3c:dc46d4a131d1435ea308b6ab24fa2028"
+      "drm_key": "72c30ce1b2f3afcb4bda73d25866c54f:d67e3b3dbe99e6693a56295e54d313e0"
     },
     {
       "match_id": "B0HS8HMDZ1",
@@ -361,6 +405,20 @@
       "is_free": false,
       "stream_url": {
         "Original Server": "https://dai.google.com/ssai/event/jRQlKg2DQWa70jsLHUtxGA/master.m3u8"
+      }
+    },
+    {
+      "match_id": "1090559196",
+      "title": "Indonesia vs Thailand - 13 Dec 2026",
+      "synopsis": "Watch Indonesia take on Thailand in the DP World Women's U19 Asia Cup 2026 as both sides look to bounce back from opening defeats and secure their first victory in a crucial Group A encounter, LIVE only on Sony LIV.",
+      "status": "LIVE",
+      "time": "13 Dec 2026, 10:20 AM",
+      "cover_image": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030976/1796986346126592_AWCU19_13Dec_Indonesia_vs_Thailand_live_landscape_thumb.jpg",
+      "logo": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030976/1796986346126592_AWCU19_13Dec_Indonesia_vs_Thailand_live_landscape_thumb.jpg",
+      "match_url": "https://dai.google.com/ssai/event/wpnMSLxCRxGlRNjj2CnEew/master.m3u8",
+      "is_free": false,
+      "stream_url": {
+        "Original Server": "https://dai.google.com/ssai/event/wpnMSLxCRxGlRNjj2CnEew/master.m3u8"
       }
     },
     {
@@ -405,8 +463,8 @@
       "synopsis": "Watch all the action from MG Indian Super League 2026-27, exclusively on Sony LIV.",
       "status": "UPCOMING",
       "time": "",
-      "cover_image": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030863/1796819271255767_ISL_26_Mumbai-City-FC-vs-East-Bengal-FC_promo_DDT_landscape_thumb.jpg",
-      "logo": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030863/1796819271255767_ISL_26_Mumbai-City-FC-vs-East-Bengal-FC_promo_DDT_landscape_thumb.jpg",
+      "cover_image": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030863/1796819257560767_ISL_26_Mumbai-City-FC-vs-East-Bengal-FC_promo_Tonight_landscape_thumb.jpg",
+      "logo": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030863/1796819257560767_ISL_26_Mumbai-City-FC-vs-East-Bengal-FC_promo_Tonight_landscape_thumb.jpg",
       "match_url": "https://www.sonyliv.com/custom-live/1090558161",
       "is_free": false,
       "stream_url": {}
