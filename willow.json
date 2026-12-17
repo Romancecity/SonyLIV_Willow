@@ -7,7 +7,7 @@
   "version": "1.0",
   "channels_amount": 234,
   "live_count": 7,
-  "last_update": "06:02 PM 17-12-2026",
+  "last_update": "06:04 PM 17-12-2026",
   "events": [
     {
       "match_id": "B0HS5K661R",
@@ -300,23 +300,6 @@
       "drm_key": "e11400060df25f2c3d3ca1488c801793:fb179676ff9680ca717df89e0fe06c47"
     },
     {
-      "match_id": "B0HRCB1WXZ",
-      "title": "Big Bash League 2026-27 - 4th Match - Hobart Hurricanes vs Brisbane Heat",
-      "synopsis": "Big Bash League 2026-27 - 4th Match - Hobart Hurricanes vs Brisbane Heat",
-      "status": "LIVE",
-      "time": "LIVE NOW",
-      "cover_image": "https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.7c22b39d-6cf9-4b4f-bedb-d65b7a4f32a5/2/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/s-z/willowtv/logos/channels-logo-white-stacked.png%7C0,0,1920,1080+0,0,1920,1080+1724,885,117,117_kvebed36e78eaa0330f200bb6045a52aca_SX624_FMjpg_.jpeg",
-      "match_url": "https://www.amazon.com/gp/video/detail/B0HRCB1WXZ",
-      "is_free": false,
-      "stream_url": {
-        "Fastly Server": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/sybvjr2bv3/out/v1/db4bbfb98e4345788cb4ec16e9a8f84a/cenc.mpd",
-        "Amazon Server": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/sybvjr2bv3/out/v1/db4bbfb98e4345788cb4ec16e9a8f84a/cenc.mpd",
-        "Cloudfront Server 1": "https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/sybvjr2bv3/out/v1/db4bbfb98e4345788cb4ec16e9a8f84a/cenc.mpd",
-        "Cloudfront Server 2": "https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/sybvjr2bv3/out/v1/db4bbfb98e4345788cb4ec16e9a8f84a/cenc.mpd"
-      },
-      "drm_key": "95f85943eea03f64b65d988d4f0e2db8:8937c65e0700dc0b69e9f10e066da092"
-    },
-    {
       "match_id": "1090559617",
       "title": "Mumbai City FC vs Mohun Bagan Super Giant - 17 Dec 2026",
       "synopsis": "Mumbai City FC welcome Mohun Bagan Super Giant to the Mumbai Football Arena for an exciting Indian Super League showdown. The hosts aim to make home advantage count, while Mohun Bagan look to secure valuable points on the road. Watch all the action LIVE, only on Sony LIV.",
@@ -403,6 +386,22 @@
       "is_free": false,
       "stream_url_alpha": {
         "Server 1": "https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8"
+      }
+    },
+    {
+      "match_id": "hh-vs-brh-4th-t20-live",
+      "title": "Hobart Hurricanes vs Brisbane Heat",
+      "sport": "Cricket",
+      "sub_category": "Big Bash League 2026/27",
+      "status": "LIVE",
+      "start_time_bst": "Dec 17, 2026, 02:15:00 PM",
+      "time": "Dec 17, 2026, 02:15:00 PM",
+      "logo": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796286963540x302.jpg",
+      "cover_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796286963540x302.jpg",
+      "is_free": false,
+      "stream_url_alpha": {
+        "Server 1": "https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8",
+        "Server 2": "https://tencent-cdn.tapmad.com/v1/01a145abfb3a1ea540a81c2b41b751/01a145ae0ac115fc600b1e3e9683da/main.m3u8"
       }
     },
     {
