@@ -7,7 +7,7 @@
   "version": "1.0",
   "channels_amount": 195,
   "live_count": 51,
-  "last_update": "09:32 PM 19-12-2026",
+  "last_update": "09:34 PM 19-12-2026",
   "events": [
     {
       "match_id": "B0HS5K661R",
@@ -533,6 +533,21 @@
       }
     },
     {
+      "match_id": "laliga--sevilla-vs-racing-santander-live",
+      "title": "Sevilla vs Racing Santander",
+      "sport": "Football",
+      "sub_category": "LaLiga 2026/27",
+      "status": "LIVE",
+      "start_time_bst": "Dec 19, 2026, 07:00:00 PM",
+      "time": "Dec 19, 2026, 07:00:00 PM",
+      "logo": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1797412019540x302.jpg",
+      "cover_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1797412019540x302.jpg",
+      "is_free": false,
+      "stream_url_alpha": {
+        "Server 1": "https://tencent-cdn.tapmad.com/v1/01a145abfb3a1ea540a81c2b41b751/01a145ae0ac115fc600b1e3e9683da/main.m3u8"
+      }
+    },
+    {
       "match_id": "laliga--valencia-vs-espanyol-live",
       "title": "Valencia vs Espanyol",
       "sport": "Football",
@@ -552,15 +567,13 @@
       "title": "Lapilus vs Mckee",
       "sport": "Cricket",
       "sub_category": "PFL 2026",
-      "status": "LIVE",
+      "status": "UPCOMING",
       "start_time_bst": "Dec 19, 2026, 10:00:00 PM",
       "time": "Dec 19, 2026, 10:00:00 PM",
       "logo": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1797289635540x302.jpg",
       "cover_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1797289635540x302.jpg",
       "is_free": false,
-      "stream_url_alpha": {
-        "Server 1": "https://multiregion-asia-cdn.tapmad.com/v1/01a154a641d51567ee931e109fa59f/01a154a676281ea557841e1612cf77/main.m3u8"
-      }
+      "stream_url_alpha": {}
     },
     {
       "match_id": "laliga--osasuna-vs-villarreal-live",
@@ -741,19 +754,6 @@
       "time": "Dec 21, 2026, 11:30:00 PM",
       "logo": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1792147882540x302.jpg",
       "cover_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1792147882540x302.jpg",
-      "is_free": false,
-      "stream_url_alpha": {}
-    },
-    {
-      "match_id": "sys-vs-mlr-9th-t20-live",
-      "title": "Sydney Sixers vs Melbourne Renegades",
-      "sport": "Cricket",
-      "sub_category": "Big Bash League 2026/27",
-      "status": "UPCOMING",
-      "start_time_bst": "Dec 22, 2026, 02:15:00 PM",
-      "time": "Dec 22, 2026, 02:15:00 PM",
-      "logo": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1797564625540x302.jpg",
-      "cover_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1797564625540x302.jpg",
       "is_free": false,
       "stream_url_alpha": {}
     },
