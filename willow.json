@@ -6,8 +6,8 @@
   "work_place": "https://ireentechnology.netlify.app",
   "version": "1.0",
   "channels_amount": 152,
-  "live_count": 8,
-  "last_update": "03:35 PM 26-12-2026",
+  "live_count": 10,
+  "last_update": "03:36 PM 26-12-2026",
   "events": [
     {
       "match_id": "amzn1.dv.gti.8642b0c3-9abb-489e-b7df-8dd199c83394",
@@ -37,9 +37,9 @@
       "match_id": "amzn1.dv.gti.a727b574-daff-4f2c-963f-aa68b47e5c27",
       "title": "Big Bash League 2026-27 - 13th Match - Perth Scorchers vs Melbourne Stars",
       "synopsis": "Big Bash League 2026-27 - 13th Match - Perth Scorchers vs Melbourne Stars",
-      "status": "UPCOMING",
-      "time": "Live at 4:15 PM BDT",
-      "cover_image": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.a727b574-daff-4f2c-963f-aa68b47e5c27/1/BOXART-16X9/en-US._UR1920,1080_.jpeg",
+      "status": "LIVE",
+      "time": "3:45 PM BDT",
+      "cover_image": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.a727b574-daff-4f2c-963f-aa68b47e5c27/2/BOXART-16X9/en-US._UR1920,1080_.jpeg",
       "match_url": "https://www.amazon.com/gp/video/detail/B0HLNSXGQM?jic=32%7CCgh3aWxsb3d0dhIMc3Vic2NyaXB0aW9u&ref_=atv_3p_amz_c_Gu0OSt_2_3",
       "is_free": false,
       "stream_url_alpha": "",
@@ -389,13 +389,15 @@
       "title": "Perth Scorchers vs Melbourne Stars",
       "sport": "Cricket",
       "sub_category": "Big Bash League 2026/27",
-      "status": "UPCOMING",
+      "status": "LIVE",
       "start_time_bst": "Dec 26, 2026, 04:15:00 PM",
       "time": "Dec 26, 2026, 04:15:00 PM",
       "logo": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1797931696540x302.jpg",
       "cover_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1797931696540x302.jpg",
       "is_free": false,
-      "stream_url_alpha": {}
+      "stream_url_alpha": {
+        "Server 1": "https://tencent-cdn.tapmad.com/v1/01a14a9fb90c15fc60e91e1786b061/01a14a9feb881ea540a81c2b41b75e/main.m3u8"
+      }
     },
     {
       "match_id": "aus-vs-nz-3rd-test-live",
