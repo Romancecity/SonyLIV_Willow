@@ -6,8 +6,8 @@
   "work_place": "https://ireentechnology.netlify.app",
   "version": "1.0",
   "channels_amount": 121,
-  "live_count": 12,
-  "last_update": "05:00 AM 28-12-2026",
+  "live_count": 13,
+  "last_update": "05:01 AM 28-12-2026",
   "events": [
     {
       "match_id": "amzn1.dv.gti.67c9b709-4463-4b32-b1df-2c9d87d7896d",
@@ -314,13 +314,15 @@
       "title": "Australia vs New Zealand",
       "sport": "Cricket",
       "sub_category": "New Zealand Tour of Australia 2026/27",
-      "status": "UPCOMING",
-      "start_time_bst": "Dec 28, 2026, 05:30:00 AM",
-      "time": "Dec 28, 2026, 05:30:00 AM",
+      "status": "LIVE",
+      "start_time_bst": "Dec 26, 2026, 05:30:00 AM",
+      "time": "Dec 26, 2026, 05:30:00 AM",
       "logo": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1797932012540x302.jpg",
       "cover_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1797932012540x302.jpg",
       "is_free": false,
-      "stream_url_alpha": {}
+      "stream_url_alpha": {
+        "Server 1": "https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8"
+      }
     },
     {
       "match_id": "sa-vs-eng-2nd-test-live",
