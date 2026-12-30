@@ -5,9 +5,9 @@
   "website": "https://anamul.pages.dev",
   "work_place": "https://ireentechnology.netlify.app",
   "version": "1.0",
-  "channels_amount": 106,
-  "live_count": 2,
-  "last_update": "01:25 PM 30-12-2026",
+  "channels_amount": 107,
+  "live_count": 3,
+  "last_update": "01:32 PM 30-12-2026",
   "events": [
     {
       "match_id": "amzn1.dv.gti.67c9b709-4463-4b32-b1df-2c9d87d7896d",
@@ -338,13 +338,16 @@
       "title": "Perth Scorchers vs Sydney Thunder",
       "sport": "Cricket",
       "sub_category": "Big Bash League 2026/27",
-      "status": "UPCOMING",
+      "status": "LIVE",
       "start_time_bst": "Dec 30, 2026, 02:15:00 PM",
       "time": "Dec 30, 2026, 02:15:00 PM",
       "logo": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1798103310540x302.jpg",
       "cover_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1798103310540x302.jpg",
       "is_free": false,
-      "stream_url_alpha": {}
+      "stream_url_alpha": {
+        "Server 1": "https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8",
+        "Server 2": "https://serieAleague.akamaized.net/hls/live/2107107/A1@25853-tapmad/master.m3u8"
+      }
     },
     {
       "match_id": "longines-fei-jumping-world-cup-2026",
@@ -438,6 +441,19 @@
       "stream_url_alpha": {}
     },
     {
+      "match_id": "lorient-vs-auxerre-ligue-one-live-match",
+      "title": "Lorient vs Auxerre",
+      "sport": "Football",
+      "sub_category": "French Ligue 1 2026/27",
+      "status": "UPCOMING",
+      "start_time_bst": "Jan 03, 2027, 02:00:00 AM",
+      "time": "Jan 03, 2027, 02:00:00 AM",
+      "logo": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1798528734540x302.jpg",
+      "cover_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1798528734540x302.jpg",
+      "is_free": false,
+      "stream_url_alpha": {}
+    },
+    {
       "match_id": "toulouse-vs-angers-ligue-one-live-match",
       "title": "Toulouse vs Angers",
       "sport": "Football",
@@ -460,19 +476,6 @@
       "time": "Jan 03, 2027, 02:00:00 AM",
       "logo": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1798528446540x302.jpg",
       "cover_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1798528446540x302.jpg",
-      "is_free": false,
-      "stream_url_alpha": {}
-    },
-    {
-      "match_id": "lorient-vs-auxerre-ligue-one-live-match",
-      "title": "Lorient vs Auxerre",
-      "sport": "Football",
-      "sub_category": "French Ligue 1 2026/27",
-      "status": "UPCOMING",
-      "start_time_bst": "Jan 03, 2027, 02:00:00 AM",
-      "time": "Jan 03, 2027, 02:00:00 AM",
-      "logo": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1798528734540x302.jpg",
-      "cover_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1798528734540x302.jpg",
       "is_free": false,
       "stream_url_alpha": {}
     },
@@ -525,6 +528,19 @@
       "time": "Jan 03, 2027, 10:15:00 PM",
       "logo": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1798528847540x302.jpg",
       "cover_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1798528847540x302.jpg",
+      "is_free": false,
+      "stream_url_alpha": {}
+    },
+    {
+      "match_id": "paris fc-vs-le havre-ligue-one-live-match",
+      "title": "Paris FC vs Le Havre",
+      "sport": "Football",
+      "sub_category": "French Ligue 1 2026/27",
+      "status": "UPCOMING",
+      "start_time_bst": "Jan 03, 2027, 10:15:00 PM",
+      "time": "Jan 03, 2027, 10:15:00 PM",
+      "logo": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1798527979540x302.jpg",
+      "cover_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1798527979540x302.jpg",
       "is_free": false,
       "stream_url_alpha": {}
     },
