@@ -5,9 +5,9 @@
   "website": "https://anamul.pages.dev",
   "work_place": "https://ireentechnology.netlify.app",
   "version": "1.0",
-  "channels_amount": 202,
-  "live_count": 3,
-  "last_update": "01:43 PM 02-01-2027",
+  "channels_amount": 205,
+  "live_count": 6,
+  "last_update": "01:46 PM 02-01-2027",
   "events": [
     {
       "match_id": "amzn1.dv.gti.67c9b709-4463-4b32-b1df-2c9d87d7896d",
@@ -352,39 +352,45 @@
       "title": "Sydney Thunder vs Perth Scorchers",
       "sport": "Cricket",
       "sub_category": "Big Bash League 2026/27",
-      "status": "UPCOMING",
+      "status": "LIVE",
       "start_time_bst": "Jan 02, 2027, 02:15:00 PM",
       "time": "Jan 02, 2027, 02:15:00 PM",
       "logo": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1798456097540x302.jpg",
       "cover_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1798456097540x302.jpg",
       "is_free": false,
-      "stream_url_alpha": {}
+      "stream_url_alpha": {
+        "Server 1": "https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8"
+      }
     },
     {
       "match_id": "bangladesh-football-league-2026",
       "title": "Dhaka Wanderers Club vs Rahamatgonj MFS - Round 11",
       "sport": "Football",
       "sub_category": "Bangladesh Football League 2026/27",
-      "status": "UPCOMING",
+      "status": "LIVE",
       "start_time_bst": "Jan 02, 2027, 02:30:00 PM",
       "time": "Jan 02, 2027, 02:30:00 PM",
       "logo": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1798716749540x302.jpg",
       "cover_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1798716749540x302.jpg",
       "is_free": false,
-      "stream_url_alpha": {}
+      "stream_url_alpha": {
+        "Server 1": "https://tencent-cdn.tapmad.com/v1/01a1456f124d15fc600b1e3e9683d7/01a145990eba15fc60e91e1786b054/main.m3u8"
+      }
     },
     {
       "match_id": "bangladesh-football-league-2026",
       "title": "Abahani Ltd. Dhaka vs Fortis FC Ltd.",
       "sport": "Football",
       "sub_category": "Bangladesh Football League 2026/27",
-      "status": "UPCOMING",
+      "status": "LIVE",
       "start_time_bst": "Jan 02, 2027, 02:30:00 PM",
       "time": "Jan 02, 2027, 02:30:00 PM",
       "logo": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1798716630540x302.jpg",
       "cover_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1798716630540x302.jpg",
       "is_free": false,
-      "stream_url_alpha": {}
+      "stream_url_alpha": {
+        "Server 1": "https://tencent-cdn.tapmad.com/v1/01a145abfb3a1ea540a81c2b41b751/01a145ae0ac115fc600b1e3e9683da/main.m3u8"
+      }
     },
     {
       "match_id": "laliga--rayo-vallecano-vs-atletico-madrid-live",
@@ -539,6 +545,45 @@
       "time": "Jan 03, 2027, 02:15:00 PM",
       "logo": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1798525249540x302.jpg",
       "cover_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1798525249540x302.jpg",
+      "is_free": false,
+      "stream_url_alpha": {}
+    },
+    {
+      "match_id": "ind-vs-zim-1st-odi-live",
+      "title": "India vs Zimbabwe",
+      "sport": "Cricket",
+      "sub_category": "Zimbabwe Tour of India 2027",
+      "status": "UPCOMING",
+      "start_time_bst": "Jan 03, 2027, 02:30:00 PM",
+      "time": "Jan 03, 2027, 02:30:00 PM",
+      "logo": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1798628340540x302.jpg",
+      "cover_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1798628340540x302.jpg",
+      "is_free": false,
+      "stream_url_alpha": {}
+    },
+    {
+      "match_id": "sa-vs-eng-3rd-test-live",
+      "title": "South Africa vs England",
+      "sport": "Cricket",
+      "sub_category": "England Tour of South Africa 2026/27",
+      "status": "UPCOMING",
+      "start_time_bst": "Jan 03, 2027, 02:30:00 PM",
+      "time": "Jan 03, 2027, 02:30:00 PM",
+      "logo": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1798455203540x302.jpg",
+      "cover_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1798455203540x302.jpg",
+      "is_free": false,
+      "stream_url_alpha": {}
+    },
+    {
+      "match_id": "laliga--villarreal-vs-sevilla-live",
+      "title": "Villarreal vs Sevilla",
+      "sport": "Football",
+      "sub_category": "LaLiga 2026/27",
+      "status": "UPCOMING",
+      "start_time_bst": "Jan 03, 2027, 07:00:00 PM",
+      "time": "Jan 03, 2027, 07:00:00 PM",
+      "logo": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1798850877540x302.jpg",
+      "cover_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1798850877540x302.jpg",
       "is_free": false,
       "stream_url_alpha": {}
     },
